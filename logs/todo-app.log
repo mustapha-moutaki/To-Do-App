@@ -120,3 +120,6 @@ Caused by: java.net.UnknownHostException: prod-server: Temporary failure in name
 2025-10-26T18:42:24.924+01:00  INFO 20908 --- [Todo Application] [restartedMain] c.mustapha.todo_app.TodoAppApplication   : Started TodoAppApplication in 3.746 seconds (process running for 4.448)
 2025-10-26T18:44:26.992+01:00  INFO 20908 --- [Todo Application] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
 2025-10-26T18:44:26.993+01:00  INFO 20908 --- [Todo Application] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-10-26T18:56:03.361+01:00  INFO 20908 --- [Todo Application] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-26T18:56:03.363+01:00  INFO 20908 --- [Todo Application] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-26T18:56:03.366+01:00  INFO 20908 --- [Todo Application] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
